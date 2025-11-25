@@ -1,0 +1,37 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# User-specific settings
+/UserSettings/
+/.vs/
+/.vscode/
+/*.csproj
+/*.sln
+/*.unityproj
+/*.suo
+/*.tmp
+
+# Asset Store and cache data
+/[Aa]ssets/AssetStoreTools*
+
+# Crash and debug logs
+*.stacktrace
+*.log
+
+# Generated data
+/[Pp]ackages/packages-lock.json
+/[Pp]rojectSettings/ProjectVersion.txt
+/[Pp]rojectSettings/UnityConnectSettings.asset
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
